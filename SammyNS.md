@@ -1,0 +1,1 @@
+None by everyone as the store owner that everyone buys from.
